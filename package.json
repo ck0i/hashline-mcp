@@ -1,0 +1,21 @@
+{
+  "name": "hashline-mcp",
+  "version": "1.0.0",
+  "description": "MCP server providing hashline-based file editing — content-hashed line references for precise, verifiable edits",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "npx tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.7.3"
+  }
+}
